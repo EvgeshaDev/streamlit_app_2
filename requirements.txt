@@ -1,0 +1,3 @@
+crewai==0.121.1
+streamlit>=1.36
+requests
